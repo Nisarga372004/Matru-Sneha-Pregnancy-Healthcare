@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample Kannada overrides — extend for full localization -->
+<resources>
+    <string name="app_name">ಮಾತೃ-ಸ್ನೇಹ ಆರೋಗ್ಯ</string>
+    <string name="splash_tagline">ನಿಮ್ಮ ಜೇಬಿನ ಗರ್ಭಧಾರಣೆ ಮಾರ್ಗದರ್ಶಿ</string>
+</resources>

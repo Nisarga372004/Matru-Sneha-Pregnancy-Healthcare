@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matru-Sneh Health</string>
+    <string name="splash_tagline">Your pocket pregnancy guide</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="kick_counter">Kick Counter</string>
+    <string name="checkup_countdown">Check-up Countdown</string>
+    <string name="nutrition_guide">Nutrition Guide</string>
+    <string name="health_alert">Health Alert</string>
+    <string name="week_tracker">Week Tracker</string>
+    <string name="emergency_call">Call helpline</string>
+    <string name="channel_reminders">Care reminders</string>
+    <string name="emergency_helpline">108</string>
+</resources>
